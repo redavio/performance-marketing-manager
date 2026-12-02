@@ -1,4 +1,4 @@
-# Performance Marketing Manager
+# Performance Marketing Manager Agent
 
 A template for a performance marketing manager agent. It checks your paid channels every
 morning, says "Nothing unusual." on a normal day, and proposes up to 5 fixes when
