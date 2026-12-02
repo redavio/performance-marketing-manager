@@ -1,0 +1,12 @@
+[project]
+name = "performance-marketing-manager"
+version = "1.0.0"
+description = "A template performance marketing manager agent that runs on the Redavio tools."
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools]
+py-modules = []

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "redavio-library": {
+      "type": "http",
+      "url": "https://www.redavio.com/mcp"
+    },
+    "redavio-ads": {
+      "type": "http",
+      "url": "https://app.redavio.com/mcp"
+    }
+  }
+}
